@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:is(.____unused____));
+
 :root {
   --bg: #fafaf9;
   --text: #1a1a1a;
