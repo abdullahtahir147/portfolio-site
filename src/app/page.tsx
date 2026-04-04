@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 const tabs = [
   { id: "projects", label: "Current Projects" },
@@ -229,31 +229,18 @@ const socials = [
 ];
 
 export default function Home() {
-  const [ready, setReady] = useState(false);
   const [activeTab, setActiveTab] = useState<TabId>("projects");
 
-  useEffect(() => {
-    // Wait a beat so the user sees the blank, then everything refines into place
-    const t = setTimeout(() => setReady(true), 400);
-    return () => clearTimeout(t);
-  }, []);
-
   return (
-    <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center">
+    <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center overflow-hidden -mt-8">
 
       {/* === DESKTOP (lg+) === */}
-      <div
-        className="hidden lg:block w-full max-w-[1340px] mx-auto px-12 transition-all duration-700 ease-out"
-        style={{
-          opacity: ready ? 1 : 0,
-          transform: ready ? "translateY(0) scale(1)" : "translateY(24px) scale(0.96)",
-        }}
-      >
+      <div className="hidden lg:block w-full max-w-[1340px] mx-auto px-12">
         <div
           className="grid items-center gap-12"
           style={{ gridTemplateColumns: "320px 220px 1fr" }}
         >
-          {/* Left — profile */}
+          {/* Left - photo + info */}
           <div className="flex flex-col">
             <div className="w-[300px] h-[300px] rounded-2xl overflow-hidden">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -263,67 +250,61 @@ export default function Home() {
                 className="w-full h-full object-cover object-[center_15%]"
               />
             </div>
-            <h1 className="mt-6 text-3xl font-bold tracking-tight leading-tight">
-              Abdullah Tahir<span className="accent">.</span>
-            </h1>
-            <p className="mt-1.5 text-sm text-[var(--muted)]">
-              Data Scientist · Comedian · Builder
-            </p>
-            <p className="mt-4 text-sm text-[var(--muted)] leading-relaxed">
-              Based in London. I build AI products at work, teach people how to
-              build their own, and do stand-up at night.
-            </p>
-            <div className="mt-5 flex gap-5">
-              {socials.map((s) => (
-                <Link
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm text-[var(--muted)] hover:text-[var(--accent)] transition-colors"
-                >
-                  {s.label}
-                </Link>
-              ))}
+              <h1 className="mt-6 text-3xl font-bold tracking-tight leading-tight">
+                Abdullah Tahir<span className="accent">.</span>
+              </h1>
+              <p className="mt-1.5 text-sm text-[var(--muted)]">
+                Data Scientist · Comedian · Builder
+              </p>
+              <p className="mt-4 text-sm text-[var(--muted)] leading-relaxed">
+                Based in London. I build AI products at work, teach people how to
+                build their own, and do stand-up at night.
+              </p>
+              <div className="mt-5 flex gap-5">
+                {socials.map((s) => (
+                  <Link
+                    key={s.label}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-[var(--muted)] hover:text-[var(--accent)] transition-colors"
+                  >
+                    {s.label}
+                  </Link>
+                ))}
+              </div>
             </div>
-          </div>
 
-          {/* Center — tabs */}
-          <nav className="flex flex-col gap-3">
-            {tabs.map((tab) => (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`text-left text-base font-medium px-5 py-3.5 rounded-xl transition-all duration-200 cursor-pointer ${
-                  activeTab === tab.id
-                    ? "bg-[var(--accent)] text-white"
-                    : "text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--border)]/50"
-                }`}
-              >
-                {tab.label}
-              </button>
-            ))}
-          </nav>
+            {/* Center - tabs */}
+            <nav className="flex flex-col gap-3">
+              {tabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`text-left text-base font-medium px-5 py-3.5 rounded-xl transition-all duration-200 cursor-pointer ${
+                    activeTab === tab.id
+                      ? "bg-[var(--accent)] text-white"
+                      : "text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--border)]/50"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </nav>
 
-          {/* Right — content */}
-          <div className="min-h-[380px]">
-            <div key={activeTab} className="animate-panel-in">
-              {activeTab === "projects" && <CurrentProjectsPanel />}
-              {activeTab === "career" && <CareerPanel />}
-              {activeTab === "comedy" && <ComedyPanel />}
+            {/* Right - content */}
+            <div className="min-h-[380px]">
+              <div key={activeTab} className="animate-panel-in">
+                {activeTab === "projects" && <CurrentProjectsPanel />}
+                {activeTab === "career" && <CareerPanel />}
+                {activeTab === "comedy" && <ComedyPanel />}
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
       {/* === MOBILE (below lg) === */}
-      <div
-        className="lg:hidden px-6 py-12 w-full transition-all duration-700 ease-out"
-        style={{
-          opacity: ready ? 1 : 0,
-          transform: ready ? "translateY(0)" : "translateY(20px)",
-        }}
-      >
+      <div className="lg:hidden px-6 py-12 w-full">
         <div className="flex flex-col items-center text-center">
           <div className="w-36 h-36 rounded-2xl overflow-hidden mb-5">
             {/* eslint-disable-next-line @next/next/no-img-element */}

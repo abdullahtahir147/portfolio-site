@@ -18,7 +18,7 @@ export default function Nav() {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-[var(--bg)]/90 backdrop-blur-sm border-b border-[var(--border)]">
-      <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div className="max-w-[1340px] mx-auto px-12 h-16 flex items-center justify-between">
         <Link href="/" className="text-lg font-semibold tracking-tight">
           AT<span className="accent">.</span>
         </Link>
