@@ -12,9 +12,9 @@ export default function EventsPage() {
       {/* Intro */}
       <section className="mb-16">
         <p className="text-[var(--muted)] leading-relaxed max-w-2xl">
-          I organise events that bring people together through ideas, humour, and
-          genuine conversation. The format blends short talks, comedy, and social
-          time — designed to make networking feel natural rather than transactional.
+          I put on events in London. The idea is simple: a short talk, some comedy,
+          and a room full of people who are actually interesting to talk to. No
+          awkward networking. Just good conversation.
         </p>
       </section>
 
@@ -45,7 +45,9 @@ export default function EventsPage() {
             </p>
           </div>
           <Link
-            href="#"
+            href="https://www.eventbrite.co.uk/e/big-brains-bigger-laughs-shoreditch-tickets-1985287114201?aff=oddtdtcreator&keep_tld=true"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-6 inline-block px-5 py-2.5 bg-[var(--accent)] text-white text-sm font-medium rounded-lg hover:opacity-90 transition-opacity"
           >
             Get Tickets on Eventbrite →

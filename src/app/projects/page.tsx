@@ -6,28 +6,28 @@ const projects = [
     emoji: "📍",
     title: "Event Venue Finder",
     description:
-      "An AI-powered app to discover niche, affordable event venues in London. Filterable by price, event type, capacity, and area.",
+      "Helps you find small, affordable venues in London for events. You can filter by price, type, capacity, and area.",
     link: "#",
   },
   {
     emoji: "💼",
     title: "AI Job Aggregator",
     description:
-      "An intelligent job search system that aggregates listings, matches them to your profile, and surfaces relevant opportunities automatically.",
+      "Pulls job listings from multiple sources, compares them to your profile, and shows you what actually fits. Less scrolling, more applying.",
     link: "#",
   },
   {
     emoji: "🤖",
     title: "Visa Application Bot",
     description:
-      "An AI assistant that helps navigate the UK visa application process, answering questions and guiding users through complex requirements.",
+      "A chatbot that answers questions about UK visa applications. Built it because the gov.uk website is genuinely confusing.",
     link: "#",
   },
   {
     emoji: "💛",
     title: "Partner Connect",
     description:
-      "A concept app to help partners stay mindful of screen usage. Shared awareness layer with gentle behavioural nudges. Currently being tested as a vibe.",
+      "An app for couples to keep each other honest about screen time. Nudges you when you've been scrolling too long. Currently testing it on myself.",
     link: "#",
   },
   {

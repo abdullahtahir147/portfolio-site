@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const links = [
-  { href: "/work", label: "Work" },
+  { href: "/work", label: "Tech Career" },
   { href: "/comedy", label: "Comedy" },
   { href: "/projects", label: "Projects" },
   { href: "/events", label: "Events" },
@@ -23,33 +23,16 @@ export default function Nav() {
           AT<span className="accent">.</span>
         </Link>
 
-        {/* Desktop */}
-        <div className="hidden md:flex gap-8">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className={`text-sm tracking-wide transition-colors hover:text-[var(--accent)] ${
-                pathname === l.href ? "text-[var(--accent)]" : "text-[var(--muted)]"
-              }`}
-            >
-              {l.label}
-            </Link>
-          ))}
-        </div>
-
-        {/* Mobile toggle */}
-        <button
-          className="md:hidden text-2xl"
-          onClick={() => setOpen(!open)}
-          aria-label="Toggle menu"
+        <Link
+          href="mailto:abd.thr14@gmail.com"
+          className="text-sm font-medium px-4 py-2 bg-[var(--accent)] rounded-xl hover:opacity-90 transition-opacity" style={{ color: '#ffffff' }}
         >
-          {open ? "×" : "≡"}
-        </button>
+          Get in Touch
+        </Link>
       </div>
 
-      {/* Mobile menu */}
-      {open && (
+      {/* Mobile menu - hidden for now */}
+      {/* {open && (
         <div className="md:hidden border-t border-[var(--border)] bg-[var(--bg)] px-6 py-4 space-y-3">
           {links.map((l) => (
             <Link
@@ -64,7 +47,7 @@ export default function Nav() {
             </Link>
           ))}
         </div>
-      )}
+      )} */}
     </nav>
   );
 }

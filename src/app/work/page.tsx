@@ -12,14 +12,13 @@ export default function WorkPage() {
       {/* Summary */}
       <section className="-mt-4 mb-16">
         <p className="text-[var(--muted)] leading-relaxed max-w-2xl">
-          Applied data scientist building end-to-end marketing attribution and
-          experimentation pipelines. I&apos;ve deployed Bayesian and ML infrastructures
-          used by brands like Huel, Gymshark, and Samsonite in partnership with Meta,
-          Google, and TikTok.
+          I build marketing attribution models. The Bayesian and ML systems I&apos;ve
+          put into production are used by brands like Huel, Gymshark, and Samsonite,
+          and I work directly with teams at Meta, Google, and TikTok.
         </p>
         <p className="mt-4 text-[var(--muted)] leading-relaxed max-w-2xl">
-          Particularly skilled at turning complex concepts into clear, engaging stories
-          for non-technical stakeholders.
+          I&apos;m also the person people call when ML needs to make sense to
+          someone who isn&apos;t technical.
         </p>
       </section>
 
@@ -87,8 +86,8 @@ export default function WorkPage() {
                 confidence and dashboard usage.
               </li>
               <li>
-                Leveraged AWS to automate pipeline testing and execution, and GenAI tools
-                to accelerate research, prototype testing, and technical demos.
+                Used AWS to automate pipeline testing, and GenAI tools to speed up
+                research and prototyping.
               </li>
             </ul>
 
@@ -97,16 +96,17 @@ export default function WorkPage() {
             </p>
             <ul className="mt-2 space-y-2 text-[var(--muted)] leading-relaxed">
               <li>
-                Primary liaison for ML tech-to-non-tech communication, leading onboarding
-                sessions and monthly presentations company-wide.
+                I run ML onboarding for new joiners and do monthly company-wide
+                presentations explaining what the data science team is actually doing.
               </li>
               <li>
-                Prepared detailed reports translating advanced methodologies into
-                actionable insights for TikTok World &apos;24.
+                Wrote the reports that went to TikTok World &apos;24, turning our
+                methodology into something their team could act on.
               </li>
               <li>
-                Explained complex models clearly to high-profile clients like Meta, Huel,
-                Gymshark, and Doc Martens, aligning solutions with their business goals.
+                Regularly explain how our models work to clients like Meta, Huel,
+                Gymshark, and Doc Martens. Most of them aren&apos;t technical, so
+                the job is making it make sense.
               </li>
             </ul>
           </div>
@@ -117,16 +117,16 @@ export default function WorkPage() {
         <div className="border-l-2 border-[var(--accent)] pl-6 mb-12">
           <ul className="space-y-2 text-[var(--muted)] leading-relaxed">
             <li>
-              Regularly building AI tools to solve daily problems — a niche venue finder,
-              an AI job intelligence system, and a visa application helper.
+              Building AI tools on the side: a venue finder for London events,
+              a job search tool, and a visa application helper.
             </li>
             <li>
-              Organising hands-on workshops teaching non-tech people how to develop
-              products using LLMs.
+              Running workshops where non-tech people build their first product
+              with LLMs in a couple of hours.
             </li>
             <li>
-              Volunteering mentor with 1 Million Mentors, supporting students exploring
-              careers in AI and technology.
+              Mentoring with 1 Million Mentors, mostly helping students who are
+              curious about AI but don&apos;t know where to start.
             </li>
           </ul>
         </div>
@@ -140,17 +140,15 @@ export default function WorkPage() {
             <p className="text-sm text-[var(--muted)]">Enki · London · May 2021 – Sept 2022</p>
             <ul className="mt-2 space-y-2 text-[var(--muted)] leading-relaxed">
               <li>
-                Built interactive programming and AI courses for beginners, simplifying
-                complex technical concepts for a global user base.
+                Wrote interactive programming and AI courses for beginners.
               </li>
               <li>
-                Analysed user behaviour and content engagement to drive a 20% increase
-                in mobile app engagement.
+                Dug into user data and figured out what was working. Mobile app
+                engagement went up 20%.
               </li>
               <li>
-                Grew Instagram content engagement by 110% in 3 months through
-                experimentation with formats, storytelling, and educational short-form
-                content.
+                Took over the Instagram, tried a bunch of different formats, and
+                grew engagement 110% in 3 months.
               </li>
             </ul>
           </div>

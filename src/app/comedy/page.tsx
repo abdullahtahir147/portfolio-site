@@ -17,16 +17,16 @@ export default function ComedyPage() {
     <div className="max-w-4xl mx-auto px-6 py-24">
       <SectionHeading
         title="Comedy"
-        subtitle="Stand-up, storytelling, and making rooms laugh."
+        subtitle="Stand-up and storytelling."
       />
 
       {/* Bio */}
       <section className="mb-16">
         <p className="text-[var(--muted)] leading-relaxed max-w-2xl">
-          I perform stand-up comedy in London alongside my career in data science.
-          My style blends observational humour with personal stories, drawing on
-          life in London, work culture, relationships, technology, and the experience
-          of navigating multiple cultures.
+          I do stand-up comedy in London. Most of my material comes from real life:
+          growing up in Pakistan, studying in Turkey, working in tech, dating in
+          London, and the general absurdity of trying to explain AI to your family.
+          Runner-up at gong shows at the Comedy Store and Backyard Comedy Club.
         </p>
       </section>
 
@@ -46,26 +46,11 @@ export default function ComedyPage() {
         </div>
       </section>
 
-      {/* Venues */}
-      <section className="mb-16">
-        <h3 className="text-2xl font-semibold mb-6">Venues I&apos;ve loved performing at</h3>
-        <ul className="space-y-2">
-          {venues.map((v) => (
-            <li
-              key={v}
-              className="text-[var(--muted)] pl-4 border-l-2 border-[var(--accent)]"
-            >
-              {v}
-            </li>
-          ))}
-        </ul>
-      </section>
-
       {/* Upcoming */}
       <section>
         <h3 className="text-2xl font-semibold mb-6">Upcoming Gigs</h3>
         <p className="text-[var(--muted)]">
-          Stay tuned — new dates coming soon.
+          New dates coming soon.
         </p>
       </section>
     </div>
