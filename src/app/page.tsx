@@ -177,28 +177,16 @@ function ComedyPanel() {
   return (
     <div className="space-y-5">
       <p className="text-sm text-[var(--muted)] leading-relaxed">
-        I do stand-up in London. Most of the material comes from real life:
-        growing up in Pakistan, working in tech, dating, and the general
-        confusion of being in your late twenties.
+        I do stand-up. Started out performing in Pakistan and Turkey, did
+        some gigs in Birmingham, and for the past while I&apos;ve been
+        gigging around London. Got runner-up at gong shows at both the
+        Comedy Store and Backyard Comedy Club, which felt pretty good.
       </p>
-
-      <div>
-        <p className="text-xs font-medium text-[var(--accent)] uppercase tracking-wider mb-3">
-          Venues
-        </p>
-        <div className="flex flex-wrap gap-2">
-          {["Comedy Store (UK)", "AGU (Turkey)", "Strictly Social (Pakistan)"].map(
-            (v) => (
-              <span
-                key={v}
-                className="text-xs text-[var(--muted)] border border-[var(--border)] rounded-full px-3 py-1"
-              >
-                {v}
-              </span>
-            )
-          )}
-        </div>
-      </div>
+      <p className="text-sm text-[var(--muted)] leading-relaxed">
+        My style leans towards subtle dark humor with a bit of storytelling.
+        So it&apos;s like cheerful existential dread, but fun for the whole
+        family. Well, maybe not the whole family.
+      </p>
 
       <div>
         <p className="text-xs font-medium text-[var(--accent)] uppercase tracking-wider mb-3">
